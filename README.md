@@ -60,13 +60,6 @@ I've participated in multiple FIRST LEGO League robotics competitions, including
 
 I've also worked on hands-on mechatronic projects involving mobile robotics, electronics integration, and sensor-based systems.
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CaptainZeroX&theme=github_dark&hide_border=true&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CaptainZeroX&theme=github_dark&hide_border=true&layout=compact)
 
 ---
 
